@@ -38,6 +38,7 @@ config_files='
     conf.d/10-dotfiles.fish
     conf.d/50-abbrs.fish
     conf.d/51-colors.fish
+    conf.d/60-ssh-agent.fish
     conf.d/70-rustup.fish
     functions/ax.fish
     functions/check_dist.fish
