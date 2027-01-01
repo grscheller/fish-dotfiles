@@ -87,7 +87,7 @@ or begin
     set -gx MYPY_CACHE_DIR ~/.cache/mypy
     set -gx RUFF_CACHE_DIR ~/.cache/ruff
     set -gx CUDA_HOME /usr/local/cuda-13.0
-    set -p PATH ~/.local/bin ~/$CUDA_HOME/bin
+    set -p PATH ~/.local/bin $CUDA_HOME/bin
 
     # Mason's bin directory
     test -d ~/.local/share/nvim/mason/bin
