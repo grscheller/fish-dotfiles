@@ -66,30 +66,32 @@ or begin
     set -gx MANPAGER 'nvim +Man!'
     set -gx DIFFPROG 'nvim -d'
 
-    # Haskell locations used by Stack and Cabal
-    set -p PATH ~/.local/bin ~/.cabal/bin $PATH
-
-    # Zig toolchain
-    test -L ~/devel/zig_nightly/current
-    and set -p PATH ~/devel/zig_nightly/current
-
-    # Rust toolchain
-    test -e ~/.cargo/bin
-    and set -p PATH ~/.cargo/bin
-
     # Configure JDK & Scala
     test -d ~/.local/share/coursier/bin
     and set -p PATH ~/.local/share/coursier/bin
     jdk_version 25
 
-    # Mason's bin directory
-    test -d ~/.local/share/nvim/mason/bin
-    and set -p PATH ~/.local/share/nvim/mason/bin
+    # Haskell locations used by Stack and Cabal
+    set -p PATH ~/.local/bin ~/.cabal/bin
+
+    # Rust toolchain
+    test -e ~/.cargo/bin
+    and set -p PATH ~/.cargo/bin
+
+    # Zig toolchain
+    test -L ~/devel/zig_nightly/current
+    and set -p PATH ~/devel/zig_nightly/current
 
     # Python configuration
     set -gx PIP_REQUIRE_VIRTUALENV true
     set -gx MYPY_CACHE_DIR ~/.cache/mypy
     set -gx RUFF_CACHE_DIR ~/.cache/ruff
+    set -gx CUDA_HOME /usr/local/cuda-13.0
+    set -p PATH ~/.local/bin ~/$CUDA_HOME/bin
+
+    # Mason's bin directory
+    test -d ~/.local/share/nvim/mason/bin
+    and set -p PATH ~/.local/share/nvim/mason/bin
 
     # For Windows, locations for git, nvim and openssh
     set -l prog_files '/c/Program Files'
