@@ -33,7 +33,7 @@ or begin
                 set -gx OS_GRS linux_unsupported
             end
             # nix nix
-            test -d /nix; and set --global --export __ETC_PROFILE_NIX_SOURCED
+            test -d /nix; and set -gx __ETC_PROFILE_NIX_SOURCED 1
         case Darwin
             set -gx OS_GRS darwin_unsupported
         case FreeBSD
