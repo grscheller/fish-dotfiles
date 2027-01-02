@@ -32,7 +32,7 @@ or begin
             else
                 set -gx OS_GRS linux_unsupported
             end
-            # nix nix
+            # nix Nix: pre-set its guard so /etc/fish/conf.d/nix.fish does nothing
             test -d /nix; and set -gx __ETC_PROFILE_NIX_SOURCED 1
         case Darwin
             set -gx OS_GRS darwin_unsupported
