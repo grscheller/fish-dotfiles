@@ -32,6 +32,8 @@ or begin
             else
                 set -gx OS_GRS linux_unsupported
             end
+            # nix nix
+            test -d /nix; and set --global --export __ETC_PROFILE_NIX_SOURCED
         case Darwin
             set -gx OS_GRS darwin_unsupported
         case FreeBSD

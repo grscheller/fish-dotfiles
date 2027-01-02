@@ -4,6 +4,15 @@
 #          fish configuration. The files in conf.d get
 #          sourced BEFORE config.fish in alphabetical order.
 #
+# Factoid: This file does give you the final say. Fish sources
+#          configuration files in this order:
+#
+#              - ~/.config/fish/conf.d/*.fish
+#              - /etc/fish/conf.d/*.fish
+#              - Vendor conf.d
+#              - /etc/fish/config.fish
+#              - ~/.config/fish/config.fish
+#
 # Note: The file ~/.config/fish/conf.d/00-initial-environment.fish
 #       plays the role that ~/.profile does in a POSIX compliant shell.
 #
